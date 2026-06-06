@@ -1,0 +1,39 @@
+.root {
+    -fx-background-color: #f8fafc;
+    -fx-font-family: "Segoe UI", Inter, sans-serif;
+}
+.login-container { -fx-background-color: #ffffff; }
+.login-logo { -fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #0284c7; }
+.login-subtitle { -fx-font-size: 13px; -fx-text-fill: #64748b; }
+.auth-button-primary { -fx-background-color: #0284c7; -fx-text-fill: white; -fx-font-weight: bold; }
+.auth-button-secondary { -fx-background-color: transparent; -fx-text-fill: #475569; -fx-border-color: #cbd5e1; -fx-border-radius: 4px; }
+.error-text { -fx-text-fill: #dc2626; }
+.sidebar { -fx-background-color: #f1f5f9; -fx-border-color: #e2e8f0; -fx-border-width: 0 1 0 0; }
+.logo { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #0284c7; }
+.session-user { -fx-font-weight: bold; -fx-text-fill: #1e293b; }
+.session-stats { -fx-text-fill: #16a34a; -fx-font-weight: bold; }
+.logout-button { -fx-background-color: #cbd5e1; -fx-text-fill: #334155; }
+.main-content { -fx-background-color: #f8fafc; }
+.header-title { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #0f172a; }
+.campaign-card { -fx-background-color: #ffffff; -fx-background-radius: 6px; -fx-border-color: #e2e8f0; -fx-border-radius: 6px; }
+.card-title { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #0f172a; }
+.card-description { -fx-font-size: 13px; -fx-text-fill: #64748b; }
+.trust-badge { -fx-font-size: 11px; -fx-font-weight: bold; -fx-padding: 4 8 4 8; -fx-background-radius: 3px; }
+.trust-high { -fx-background-color: #d1fae5; -fx-text-fill: #065f46; }
+.trust-medium { -fx-background-color: #ffedd5; -fx-text-fill: #9a3412; }
+.progress-bar .track { -fx-background-color: #e2e8f0; }
+.progress-bar .bar { -fx-background-color: #0284c7; }
+.card-stats, .card-percent { -fx-font-size: 12px; -fx-text-fill: #64748b; }
+.text-field { -fx-background-color: #ffffff; -fx-text-fill: #0f172a; -fx-border-color: #cbd5e1; -fx-border-radius: 4px; }
+.action-button { -fx-background-color: #16a34a; -fx-text-fill: white; -fx-font-weight: bold; }
+.action-button-secondary { -fx-background-color: #0284c7; -fx-text-fill: white; -fx-font-weight: bold; }
+.chat-sidebar { -fx-background-color: #f1f5f9; -fx-border-color: #e2e8f0; -fx-border-width: 0 0 0 1; }
+.chat-title { -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #0f172a; }
+.chat-bubble { -fx-background-color: #e2e8f0; -fx-text-fill: #1e293b; -fx-padding: 8; -fx-background-radius: 6px; }
+.chat-send-button { -fx-background-color: #0284c7; -fx-text-fill: white; }
+.admin-panel { -fx-background-color: #fef08a; -fx-border-color: #eab308; -fx-border-radius: 6px; -fx-padding: 15; }
+.admin-title { -fx-font-weight: bold; -fx-text-fill: #854d0e; }
+.chart-container { -fx-background-color: #ffffff; -fx-border-color: #e2e8f0; -fx-border-radius: 6px; -fx-padding: 10; }
+.transparent-scroll { -fx-background: transparent; -fx-background-color: transparent; }
+.transparent-scroll .viewport { -fx-background-color: transparent; }
+.chart-series-line { -fx-stroke: #0284c7; -fx-stroke-width: 3px; }
